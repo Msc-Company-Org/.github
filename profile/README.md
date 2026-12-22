@@ -1,7 +1,3 @@
-# MSC Company
-
-Produtos digitais, IA e automação, no Rio de Janeiro.
-
 ## No ar
 
 | Produto | O que faz |
